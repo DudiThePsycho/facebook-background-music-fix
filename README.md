@@ -1,6 +1,6 @@
 # Facebook Background Music Fix
 
-An independent iOS tweak designed to keep music playing in another app while you scroll Facebook or watch a Facebook video with sound.
+Does Spotify or Apple Music pause while you scroll Facebook, even with videos muted or autoplay disabled? This iOS tweak keeps your music playing by using an audio mode that lets Facebook play alongside it.
 
 ## How it works
 
